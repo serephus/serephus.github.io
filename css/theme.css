@@ -308,6 +308,8 @@ h3 {
 
 .post-title {
   margin-bottom: var(--space-3);
+  font-size: clamp(1.55rem, 1.25rem + 1.2vw, 2.05rem);
+  line-height: 1.2;
 }
 
 .post-description {
