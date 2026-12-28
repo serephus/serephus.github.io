@@ -211,12 +211,12 @@ h3 {
 }
 
 .hero,
-.page-header,
 .post-header,
 .page-lede,
 .post-description,
 .post-list,
-.archive {
+.archive,
+#main.wrap > .prose {
   max-width: var(--measure);
 }
 
@@ -244,6 +244,9 @@ h3 {
   border: 1px solid var(--color-border);
   border-radius: 50%;
   background: var(--color-code-bg);
+  box-shadow:
+    0 0 0 3px var(--color-bg),
+    0 0 0 5px var(--color-accent);
   object-fit: cover;
 }
 
@@ -258,14 +261,6 @@ h3 {
   font-weight: 600;
   line-height: 1.15;
   letter-spacing: -0.015em;
-}
-
-.page-header {
-  margin-bottom: var(--space-6);
-}
-
-.page-title {
-  margin-bottom: var(--space-3);
 }
 
 .page-lede,
@@ -298,7 +293,6 @@ h3 {
 .post,
 .page {
   max-width: var(--measure);
-  margin-inline: auto;
 }
 
 .post-header {
