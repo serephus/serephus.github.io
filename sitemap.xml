@@ -42,6 +42,7 @@
   <url><loc>https://sereph.us/leetcode/check-if-it-is-possible-to-split-array/index.html</loc></url>
   <url><loc>https://sereph.us/leetcode/climbing-stairs-ii/index.html</loc></url>
   <url><loc>https://sereph.us/leetcode/climbing-stairs/index.html</loc></url>
+  <url><loc>https://sereph.us/leetcode/coin-change-ii/index.html</loc></url>
   <url><loc>https://sereph.us/leetcode/compute-alternating-sum/index.html</loc></url>
   <url><loc>https://sereph.us/leetcode/construct-target-array-with-multiple-sums/index.html</loc></url>
   <url><loc>https://sereph.us/leetcode/container-with-most-water/index.html</loc></url>
@@ -91,6 +92,7 @@
   <url><loc>https://sereph.us/leetcode/longest-subsequence-with-non-zero-bitwise-xor/index.html</loc></url>
   <url><loc>https://sereph.us/leetcode/majority-element/index.html</loc></url>
   <url><loc>https://sereph.us/leetcode/maximize-points-after-choosing-k-tasks/index.html</loc></url>
+  <url><loc>https://sereph.us/leetcode/maximum-absolute-sum-of-any-subarray/index.html</loc></url>
   <url><loc>https://sereph.us/leetcode/maximum-depth-of-binary-tree/index.html</loc></url>
   <url><loc>https://sereph.us/leetcode/maximum-difference-between-adjacent-elements-in-a-circular-array/index.html</loc></url>
   <url><loc>https://sereph.us/leetcode/maximum-number-of-integers-to-choose-from-a-range-i/index.html</loc></url>
@@ -104,12 +106,14 @@
   <url><loc>https://sereph.us/leetcode/merge-two-sorted-lists/index.html</loc></url>
   <url><loc>https://sereph.us/leetcode/mice-and-cheese/index.html</loc></url>
   <url><loc>https://sereph.us/leetcode/minimum-adjacent-swaps-to-partition-array/index.html</loc></url>
+  <url><loc>https://sereph.us/leetcode/minimum-distance-between-three-equal-elements-i/index.html</loc></url>
   <url><loc>https://sereph.us/leetcode/minimum-moves-to-reach-target-score/index.html</loc></url>
   <url><loc>https://sereph.us/leetcode/minimum-number-of-increments-on-subarrays-to-form-a-target-array/index.html</loc></url>
   <url><loc>https://sereph.us/leetcode/minimum-number-of-moves-to-seat-everyone/index.html</loc></url>
   <url><loc>https://sereph.us/leetcode/minimum-number-of-operations-to-move-all-balls-to-each-box/index.html</loc></url>
   <url><loc>https://sereph.us/leetcode/minimum-operations-to-make-array-sum-divisible-by-k/index.html</loc></url>
   <url><loc>https://sereph.us/leetcode/minimum-operations-to-make-the-array-increasing/index.html</loc></url>
+  <url><loc>https://sereph.us/leetcode/minimum-operations-to-transform-string/index.html</loc></url>
   <url><loc>https://sereph.us/leetcode/minimum-rotations-to-dial-a-number-i/index.html</loc></url>
   <url><loc>https://sereph.us/leetcode/minimum-string-length-after-removing-substrings/index.html</loc></url>
   <url><loc>https://sereph.us/leetcode/minimum-time-to-make-rope-colorful/index.html</loc></url>
@@ -214,6 +218,7 @@
   <url><loc>https://sereph.us/tags/bracket-sequences/index.html</loc></url>
   <url><loc>https://sereph.us/tags/breadth-first-search/index.html</loc></url>
   <url><loc>https://sereph.us/tags/combinatorics/index.html</loc></url>
+  <url><loc>https://sereph.us/tags/complete-knapsack/index.html</loc></url>
   <url><loc>https://sereph.us/tags/counting-sort/index.html</loc></url>
   <url><loc>https://sereph.us/tags/counting/index.html</loc></url>
   <url><loc>https://sereph.us/tags/depth-first-search/index.html</loc></url>
@@ -228,6 +233,7 @@
   <url><loc>https://sereph.us/tags/hash-table/index.html</loc></url>
   <url><loc>https://sereph.us/tags/heap-(priority-queue)/index.html</loc></url>
   <url><loc>https://sereph.us/tags/index.html</loc></url>
+  <url><loc>https://sereph.us/tags/knapsack-problem/index.html</loc></url>
   <url><loc>https://sereph.us/tags/knuth–morris–pratt-algorithm/index.html</loc></url>
   <url><loc>https://sereph.us/tags/lexicographically-minimal-string-rotation/index.html</loc></url>
   <url><loc>https://sereph.us/tags/linked-list/index.html</loc></url>
