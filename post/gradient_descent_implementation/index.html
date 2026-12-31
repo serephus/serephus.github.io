@@ -81,7 +81,7 @@ do
   update = 1 / col * input * (theta' * input - output)';
   theta = theta - step * update;
 until max(abs(update)) &lt;= eps
-parameters = theta;</code></pre><p>值得一提的是，由于线性代数拙计，这里的更新规则我推了好久。。。</p><p>c:</p><pre><code>void gd(trainingset *t, hypothesis *h, double step, double eps) {
+parameters = theta;</code></pre><p>值得一提的是，由于线性代数拙计，这里的更新规则我推了好久……</p><p>c:</p><pre><code>void gd(trainingset *t, hypothesis *h, double step, double eps) {
     double * temp = MA(double, t->features + 1); // 给偏导数向量申请空间
     double sum = 0;
     double sum_temp = 0;

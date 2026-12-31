@@ -142,7 +142,7 @@ mover[accent="true" i] > :not(:first-child) {
 <span style="color: #bdae93">></span>    @Nullable
 <span style="color: #bdae93">></span>    public DyeColor getColor() {
 <span style="color: #bdae93">></span>       byte var1 = (Byte)this.entityData.get(DATA_COLOR_ID);
-<span style="color: #bdae93">></span>       return var1 != 16 &amp;&amp; var1 &lt;= 15 ? DyeColor.byId(var1) : null;</code></pre><p>我们主要关注的其实是其中的 hitByShulkerBullet 这个函数，那么先单独摘出来看看:</p><pre><code data-lang="java"><span style="color: #e78a4e">private</span> void hitByShulkerBullet<span style="color: #bdae93">(</span><span style="color: #bdae93">)</span> <span style="color: #bdae93">{</span>
+<span style="color: #bdae93">></span>       return var1 != 16 &amp;&amp; var1 &lt;= 15 ? DyeColor.byId(var1) : null;</code></pre><p>我们主要关注的其实是其中的 hitByShulkerBullet 这个函数，那么先单独摘出来看看：</p><pre><code data-lang="java"><span style="color: #e78a4e">private</span> void hitByShulkerBullet<span style="color: #bdae93">(</span><span style="color: #bdae93">)</span> <span style="color: #bdae93">{</span>
     <em><span style="color: #928374">//</span></em><em><span style="color: #928374"> 被击中的潜影贝所在位置</span></em>
     <span style="color: #d8a657">Vec3</span> var1 <span style="color: #ea6962">=</span> <span style="color: #7daea3">this</span><span style="color: #bdae93">.</span>position<span style="color: #bdae93">(</span><span style="color: #bdae93">)</span><span style="color: #bdae93">;</span>
     <em><span style="color: #928374">//</span></em><em><span style="color: #928374"> 被击中的潜影贝所处的 BoundingBox（边界框）</span></em>
@@ -174,7 +174,7 @@ mover[accent="true" i] > :not(:first-child) {
             <span style="color: #7daea3">this</span><span style="color: #bdae93">.</span>level<span style="color: #bdae93">.</span>addFreshEntity<span style="color: #bdae93">(</span>var5<span style="color: #bdae93">)</span><span style="color: #bdae93">;</span>
         <span style="color: #bdae93">}</span>
     <span style="color: #bdae93">}</span>
-<span style="color: #bdae93">}</span></code></pre><p>其实这里已经非常清楚了，但是还有一处相关的代码需要贴出来:</p><pre><code data-lang="java"><span style="color: #e78a4e">public</span> <span style="color: #e78a4e">boolean</span> hurt<span style="color: #bdae93">(</span><span style="color: #d8a657">DamageSource</span> var1<span style="color: #bdae93">,</span> <span style="color: #e78a4e">float</span> var2<span style="color: #bdae93">)</span> <span style="color: #bdae93">{</span>
+<span style="color: #bdae93">}</span></code></pre><p>其实这里已经非常清楚了，但是还有一处相关的代码需要贴出来：</p><pre><code data-lang="java"><span style="color: #e78a4e">public</span> <span style="color: #e78a4e">boolean</span> hurt<span style="color: #bdae93">(</span><span style="color: #d8a657">DamageSource</span> var1<span style="color: #bdae93">,</span> <span style="color: #e78a4e">float</span> var2<span style="color: #bdae93">)</span> <span style="color: #bdae93">{</span>
     <em><span style="color: #928374">//</span></em><em><span style="color: #928374"> hurt 是一个用于处理伤害的函数，var1 是施加伤害的实体，var2 是伤害数值，最终如果伤害成功，则返回 true，否则返回 false</span></em>
     <span style="color: #d8a657">Entity</span> var3<span style="color: #bdae93">;</span>
     <span style="color: #ea6962">if</span> <span style="color: #bdae93">(</span><span style="color: #7daea3">this</span><span style="color: #bdae93">.</span>isClosed<span style="color: #bdae93">(</span><span style="color: #bdae93">)</span><span style="color: #bdae93">)</span> <span style="color: #bdae93">{</span>
