@@ -77,12 +77,12 @@ mover[accent="true" i] > :not(:first-child) {
 col = length(output);
 do
   % j = 1 / 2 / col * sum((theta' * input - output) .^ 2);
-  % 上行注释计算costfunction
+  % 上行注释计算 costfunction
   update = 1 / col * input * (theta' * input - output)';
   theta = theta - step * update;
 until max(abs(update)) &lt;= eps
 parameters = theta;</code></pre><p>值得一提的是，由于线性代数拙计，这里的更新规则我推了好久。。。</p><p>c:</p><pre><code>void gd(trainingset *t, hypothesis *h, double step, double eps) {
-    double * temp = MA(double, t->features + 1); //给偏导数向量申请空间
+    double * temp = MA(double, t->features + 1); // 给偏导数向量申请空间
     double sum = 0;
     double sum_temp = 0;
     do {
@@ -91,23 +91,23 @@ parameters = theta;</code></pre><p>值得一提的是，由于线性代数拙计
             for (int j = 0; j &lt; t->count; j++) {
                 sum_temp = 0;
                 for (int k = 0; k &lt; t->features + 1; k++) {
-                    //计算h(x)
+                    // 计算 h(x)
                     sum_temp += h->p[k] * t->p[j*(t->features + 2) + k];
                 }
                 //h(x)-y
                 sum_temp -= t->p[j*(t->features + 2) + t->features + 1];
                 //(h(x)-y)*xj
                 sum_temp *= t->p[j*(t->features + 2) + i];
-                //从1-m对上式求和
+                // 从 1-m 对上式求和
                 sum += sum_temp;
             }
-            sum /= t->count; //求和之后除样本总数
-            sum *= step;     //乘学习速率
-            temp[i] = sum;   //将偏导数项赋值给偏导数向量，计算完成之后一起更新
+            sum /= t->count; // 求和之后除样本总数
+            sum *= step;     // 乘学习速率
+            temp[i] = sum;   // 将偏导数项赋值给偏导数向量，计算完成之后一起更新
         }
         for (int i = 0; i &lt; t->features + 1; i++) {
-            h->p[i] -= temp[i]; //更新参数Theta
+            h->p[i] -= temp[i]; // 更新参数 Theta
         }
-    } while (!is_converge(temp, t->features + 1, eps)); //判断是否收敛
+    } while (!is_converge(temp, t->features + 1, eps)); // 判断是否收敛
     free(temp);
 }</code></pre></main></div></div></div><footer class="site-footer"><div class="wrap footer-inner"><p class="site-footer-text">Built with <a href="https://github.com/typst/typst">Typst</a> and <a href="https://github.com/serephus/typost">Typost</a>.</p><ul class="site-social" aria-label="Social links"><li><a href="https://github.com/serephus" class="social-link" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li><li><a href="https://steamcommunity.com/id/serephus/" class="social-link" aria-label="Steam" title="Steam"><i class="fa-brands fa-steam" aria-hidden="true"></i></a></li><li><a href="https://t.me/serephus/" class="social-link" aria-label="Telegram" title="Telegram"><i class="fa-brands fa-telegram" aria-hidden="true"></i></a></li><li><a href="mailto:i@sereph.us" class="social-link" aria-label="Email" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a></li></ul><p class="site-footer-meta">© 2026 Serephus <span class="sep" aria-hidden="true">·</span> <a href="/atom.xml">RSS</a></p></div></footer></body></html>
